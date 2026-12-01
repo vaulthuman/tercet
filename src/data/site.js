@@ -36,8 +36,8 @@ export const session = { name: "Free consultation", where: "phone" };
 
 // Booking (Calendly). One place for the event link used by the modal and /start.
 export const booking = {
-  url: "https://calendly.com/vaulthuman/tercet-free-consultation",
-  embed: "https://calendly.com/vaulthuman/tercet-free-consultation?hide_gdpr_banner=1&hide_landing_page_details=1",
+  url: "https://calendly.com/russmichaels/tercet-free-consultation",
+  embed: "https://calendly.com/russmichaels/tercet-free-consultation?hide_gdpr_banner=1&hide_landing_page_details=1",
 };
 
 // Transitional call to action: the free checklist for visitors not ready to book.
